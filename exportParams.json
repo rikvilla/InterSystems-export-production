@@ -1,0 +1,30 @@
+{
+  "exportMetadata": {
+    "projectName": "ExportProduction_20260327",
+    "productionName": "ESBPKG.FoundationProduction",
+    "fileName": "/tmp/testExport_20260327_1010.xml",
+    "includeProductionClass": false,
+    "comments": "Test for export Production."
+  },
+  "classes": [
+    "uar.bp.v1.Aggiornamento.CLS",
+    "uar.bp.v1.DummyBP.cls",
+    "uar.bp.v1.Cancellazione"
+  ],
+  "routines": [
+    "test.mac"
+  ],
+  "settings": [
+    "uar.bp.v1.Aggiornamento",
+	"uar.bp.v1.Aggiornamento.PTD",
+	"Settings:uar.bp.v1.Aggiornamento"
+  ],
+  "productionSettings": false,
+  "schedules": [
+    "Ens.Util.Schedule"
+  ],
+  "lookupTables": [
+    "UARCONF",
+	"UARCONF.lut"
+  ]
+}
