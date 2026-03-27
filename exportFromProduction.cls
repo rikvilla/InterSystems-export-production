@@ -9,7 +9,7 @@ ClassMethod Export(pConfigFile As %String) As %Status
 
     Try {
 
-        Set tConfig = ##class(%DynamicAbstractObject).%FromJSONFile(pConfigFile, "UTF8")
+        Set tConfig = ##class(%DynamicAbstractObject).%FromJSONFile(pConfigFile)
         If '$IsObject(tConfig) {
             Write /SGR("31;1"), !,"ERROR - Invalid JSON format.", /SGR(0)
             Quit
